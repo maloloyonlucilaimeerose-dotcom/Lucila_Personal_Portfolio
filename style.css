@@ -1,0 +1,135 @@
+
+/* GENERAL DESIGN */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f7fb;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* HEADER */
+header {
+    background-color: #14213d;
+    color: white;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+header h2 {
+    color: #fca311;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #fca311;
+}
+
+/* HOME SECTION */
+#home {
+    min-height: 400px;
+    background: linear-gradient(135deg, #14213d, #264b7a);
+    color: white;
+    text-align: center;
+    padding: 100px 20px;
+}
+
+#home h1 {
+    font-size: 45px;
+    color: #fca311;
+}
+
+#home h2 {
+    margin: 10px 0;
+}
+
+#home a {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 25px;
+    background-color: #fca311;
+    color: #14213d;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+/* ALL SECTIONS */
+section {
+    padding: 70px 10%;
+    text-align: center;
+}
+
+section h2 {
+    color: #14213d;
+    font-size: 30px;
+    margin-bottom: 25px;
+}
+
+section p {
+    max-width: 750px;
+    margin: 10px auto;
+}
+
+/* EDUCATION AND PROJECTS */
+#education h3,
+#projects h3 {
+    color: #264b7a;
+    margin: 15px 0;
+}
+
+/* SKILLS */
+#skills p {
+    font-weight: bold;
+    color: #264b7a;
+    font-size: 18px;
+}
+
+/* FOOTER */
+footer {
+    background-color: #14213d;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* MOBILE RESPONSIVE */
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+    }
+
+    nav {
+        justify-content: center;
+        gap: 12px;
+    }
+
+    #home h1 {
+        font-size: 32px;
+    }
+
+    section {
+        padding: 45px 6%;
+    }
+}
